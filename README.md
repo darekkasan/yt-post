@@ -2,7 +2,7 @@
 
 YouTube コミュニティポストを、Discord でリッチな埋め込みカードとして表示する Cloudflare Worker。
 
-Discord は YouTube の動画/Shorts リンクを標準で綺麗に埋め込みますが、**コミュニティポスト（`youtube.com/post/...`）はただの URL にしかなりません**。この Worker は「`youtube.com` をこの Worker のホストに置き換える」だけで、投稿者・本文・統計・画像・動画・投票/クイズ付きのカードを出します。Bot には Open Graph / activity+json を返し、実ブラウザは YouTube へ自動リダイレクトします。
+Discord は YouTube の動画/Shorts リンクを標準で綺麗に埋め込みますが、**コミュニティポスト（`youtube.com/post/...`）はただのちょっとした埋め込みにしかなりません**。この Worker は「`youtube.com` をこの Worker のホストに置き換える」だけで、投稿者・本文・統計・画像・動画・投票/クイズ付きのカードを出します。Bot には Open Graph / activity+json を返し、実ブラウザは YouTube へ自動リダイレクトします。
 
 FxEmbed / FixTweet に着想を得ています。
 
